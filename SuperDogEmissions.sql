@@ -178,8 +178,6 @@ SELECT * from Emission_Target;
 
 
 --q1
---select s.site_name, o.organization_name, select(sum(er.calculated_emission)) as total_emissions
---from Organization o, Site s, Emission_Record er
 
 select
     (select site_name from Site s where er.site_id = s.site_id) as site_name,
