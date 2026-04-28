@@ -5,7 +5,7 @@ import HomePage from './components/Pages/homepage.jsx';
 import SignUp from './components/Pages/signup.jsx';
 import './App.css';
 
-const API_BASE = 'http://localhost:5000/api';
+const API_BASE = 'http://localhost:5001/api';
 
 function ProtectedRoute({ isAuthenticated, children }) {
   if (!isAuthenticated) {

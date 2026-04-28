@@ -64,6 +64,7 @@ async function signIn(req, res) {
       }
     });
   } catch (error) {
+    console.error('Sign in failed:', error.message);
     return res.status(500).json({ message: 'Sign in failed.', error: error.message });
   }
 }
